@@ -110,6 +110,14 @@ h2 {
   font-size: 0.92rem;
 }
 
+.card p + p {
+  margin-top: 8px;
+}
+
+.card a {
+  color: #0d5b52;
+}
+
 .rodape {
   display: flex;
   justify-content: space-between;
