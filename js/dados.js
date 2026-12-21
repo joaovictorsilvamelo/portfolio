@@ -5,8 +5,7 @@ const PERFIL = {
   email: "joaovictorsilvam@gmail.com",
   links: [
     { nome: "GitHub", url: "https://github.com/joaovictorsilvamelo" },
-    { nome: "LinkedIn", url: "https://www.linkedin.com/in/jo%C3%A3o-victor-silva-melo-b34a703b3/" },
-    { nome: "Instagram", url: "https://www.instagram.com/jotinhabicholoko/" }
+    { nome: "LinkedIn", url: "https://www.linkedin.com/in/jo%C3%A3o-victor-silva-melo-b34a703b3/" }
   ]
 };
 
