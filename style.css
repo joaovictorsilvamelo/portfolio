@@ -1,20 +1,3 @@
-/* ==========================================================
-   PONTO DE PARTIDA — AULA 4
-
-   Onde a aula 3 terminou, com o R1 de hoje já resolvido como
-   referência. Se você faltou, perdeu o arquivo ou não terminou
-   a aula anterior, comece daqui.
-
-   Os requisitos estão no Material_Aula04, cada um com o critério
-   de aceite. As dicas ficam no fim daquele documento — abra só
-   se travar.
-   ========================================================== */
-
-/* ----------------------------------------------------------
-   RESULTADO DA AULA 3 — cor, tipografia e box model.
-   Não é preciso mexer nesta parte hoje.
-   ---------------------------------------------------------- */
-
 body {
   font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   font-size: 16px;
@@ -78,20 +61,6 @@ h2 {
   padding-bottom: 6px;
 }
 
-.carrossel {
-  display: flex;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  gap: 16px;
-  scroll-snap-type: x mandatory;
-}
-
-.carrossel img {
-  flex: 0 0 300px;
-  scroll-snap-align: start;
-  border: 1px solid #9fb3ab;
-}
-
 .card {
   flex: 1 1 280px;
   background-color: #e4ece9;
@@ -110,14 +79,6 @@ h2 {
   font-size: 0.92rem;
 }
 
-.card p + p {
-  margin-top: 8px;
-}
-
-.card a {
-  color: #0d5b52;
-}
-
 .rodape {
   display: flex;
   justify-content: space-between;
@@ -131,31 +92,13 @@ h2 {
   text-decoration: none;
 }
 
-/* ==========================================================
-   R1 — NAVEGAÇÃO HORIZONTAL   ·   já resolvido
-   Referência para os requisitos seguintes. O raciocínio está
-   explicado no Material_Aula04, seção 3.
-   ========================================================== */
-
 .menu ul {
-  display: flex;      /* declarado no <ul>, que é o pai dos <li> */
+  display: flex;
   gap: 24px;
-  list-style: none;   /* remove os marcadores */
-  margin: 0;          /* <ul> tem margem por padrão do navegador */
-  padding: 0;         /* e recuo à esquerda por padrão */
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-
-/* ==========================================================
-   DAQUI PARA BAIXO É COM VOCÊ
-
-   R2 · cabeçalho com foto e nome alinhados
-   R3 · galeria que se reorganiza por largura
-   R4 · rodapé em linha
-   R5 · breakpoint em 600px
-   R6 · funcionar em 360px
-   R7 · segunda página e navegação
-   R8 · carrossel de destaques
-   ========================================================== */
 
 .links {
   display: flex;
@@ -182,4 +125,41 @@ h2 {
   body, .topo, .menu, main, .rodape {
     padding: 12px;
   }
+}
+
+/* Cards de projeto */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tags li {
+  background-color: #ffffff;
+  border: 1px solid #9fb3ab;
+  border-radius: 12px;
+  padding: 0 10px;
+  font-size: 0.8rem;
+}
+
+.links-projeto {
+  display: flex;
+  gap: 16px;
+  margin-top: auto;
+}
+
+main a,
+.links-projeto a {
+  color: #0d5b52;
+  font-weight: 600;
 }

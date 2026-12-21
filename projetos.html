@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projetos — João Victor Silva Melo</title>
+  <meta name="description" content="Portfólio de João Victor Silva Melo, estudante de Sistemas de Informação.">
+  <title>Projetos · João Victor Silva Melo</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="topo">
-    <img class="foto" src="img/pfp.jpg" width="120" height="120" alt="Foto de perfil">
+    <img class="foto" src="img/pfp.jpg" width="120" height="120" alt="Foto de João Victor">
     <div class="identidade">
       <h1 id="titulo-principal">João Victor Silva Melo</h1>
-      <p class="cargo">Estudante de Sistemas de Informação · 2º período</p>
+      <p class="cargo">Estudante de Sistemas de Informação · Professor de programação</p>
     </div>
   </header>
 
@@ -26,67 +27,17 @@
   </nav>
 
   <main>
-    <section id="destaques">
-      <h2>Destaques</h2>
-      <div class="carrossel">
-        <img src="img/projeto-1.svg" alt="Cadastro de alunos">
-        <img src="img/projeto-2.svg" alt="Agenda de eventos">
-        <img src="img/projeto-3.svg" alt="Conversor de moedas">
-        <img src="img/projeto-4.svg" alt="Lista de compras">
-        <img src="img/projeto-5.svg" alt="Quiz de lógica">
-        <img src="img/projeto-6.svg" alt="Painel de notas">
-      </div>
-    </section>
-
     <section id="projetos">
       <h2>Projetos</h2>
-      <div class="galeria">
-        <article class="card">
-          <h3>Cadastro de alunos</h3>
-          <p>Formulário com validação de campos obrigatórios e mensagens de erro.</p>
-        </article>
-        <article class="card">
-          <h3>Agenda de eventos</h3>
-          <p>Listagem com filtro por categoria e ordenação por data.</p>
-        </article>
-        <article class="card">
-          <h3>Conversor de moedas</h3>
-          <p>Conversão entre três moedas com cotação fixa.</p>
-        </article>
-        <article class="card">
-          <h3>Lista de compras</h3>
-          <p>Itens adicionados dinamicamente com cálculo do total.</p>
-        </article>
-        <article class="card">
-          <h3>Quiz de lógica</h3>
-          <p>Dez perguntas de múltipla escolha com pontuação ao final.</p>
-        </article>
-        <article class="card">
-          <h3>Painel de notas</h3>
-          <p>Média por disciplina e destaque para situação de aprovação.</p>
-        </article>
-        <article class="card">
-          <h3>Biblioteca com SQLite</h3>
-          <p>Cadastro, empréstimo e remoção de livros num banco SQLite que roda no navegador (sql.js).</p>
-          <p><a href="https://github.com/joaovictorsilvamelo/biblioteca-sqlite-web" target="_blank">Ver código no GitHub</a></p>
-        </article>
-        <article class="card">
-          <h3>Exercícios de Oficina de Programação</h3>
-          <p>Resoluções das listas da faculdade: HTML, CSS, Bootstrap, JavaScript e SQL.</p>
-          <p><a href="https://github.com/joaovictorsilvamelo/oficina-de-programacao" target="_blank">Ver código no GitHub</a></p>
-        </article>
-      </div>
+      <div class="galeria" id="lista-projetos"></div>
     </section>
   </main>
 
-  <footer class="rodape" id="contato">
-    <p>joaovictorsilvam@gmail.com</p>
-    <ul class="links">
-      <li><a href="https://github.com/joaovictorsilvamelo" target="_blank">Github</a></li>
-      <li><a href="https://www.linkedin.com/in/jo%C3%A3o-victor-silva-melo-b34a703b3/" target="_blank">LinkedIn</a></li>
-      <li><a href="https://www.instagram.com/jotinhabicholoko/" target="_blank">Instagram</a></li>
-    </ul>
+  <footer class="rodape" id="rodape">
+    <p><a href="mailto:joaovictorsilvam@gmail.com">joaovictorsilvam@gmail.com</a></p>
   </footer>
 
+  <script src="js/dados.js"></script>
+  <script src="js/pagina.js"></script>
 </body>
-</html>
+</html>
