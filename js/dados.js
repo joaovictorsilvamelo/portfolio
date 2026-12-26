@@ -41,15 +41,6 @@ const PROJETOS = [
     ]
   },
   {
-    titulo: "Exercícios de Oficina de Programação",
-    descricao: "Resoluções das listas da disciplina: HTML, CSS, Bootstrap, JavaScript e SQL.",
-    tecnologias: ["HTML", "CSS", "JavaScript", "SQL"],
-    destaque: false,
-    links: [
-      { nome: "Código", url: "https://github.com/joaovictorsilvamelo/oficina-de-programacao" }
-    ]
-  },
-  {
     titulo: "Este portfólio",
     descricao: "Site estático em HTML e CSS, com os projetos e os contatos carregados de um arquivo de dados em JavaScript.",
     tecnologias: ["HTML", "CSS", "JavaScript"],
